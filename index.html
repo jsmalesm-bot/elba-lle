@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRILL-AOS | Steak & Grill</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+    }
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+      url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:85px;
+      color:#d4a373;
+      letter-spacing:3px;
+    }
+
+    .hero p{
+      font-size:25px;
+      margin:20px 0;
+      color:#eee;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#d4a373;
+      color:#111;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:white;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:90px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      font-size:50px;
+      color:#d4a373;
+      margin-bottom:60px;
+    }
+
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      border-radius:15px;
+      overflow:hidden;
+      transition:.3s;
+      box-shadow:0 8px 20px rgba(0,0,0,.4);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .contenido{
+      padding:20px;
+    }
+
+    .contenido h3{
+      color:#d4a373;
+      font-size:30px;
+      margin-bottom:10px;
+    }
+
+    .contenido p{
+      color:#ddd;
+      margin-bottom:15px;
+    }
+
+    .precio{
+      font-size:25px;
+      font-weight:bold;
+    }
+
+    footer{
+      background:black;
+      text-align:center;
+      padding:40px;
+      color:#999;
+    }
+
+    .whatsapp{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:15px 25px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:bold;
+      box-shadow:0 5px 15px rgba(0,0,0,.5);
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:50px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .titulo{
+        font-size:35px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="hero">
+
+    <h1>GRILL-AOS</h1>
+
+    <p>Smoke • Fire • Meat 🔥</p>
+
+    <a href="#menu" class="btn">VER MENÚ</a>
+
+  </div>
+
+</header>
+
+
+<!-- CORTES -->
+
+<section id="menu">
+
+  <h2 class="titulo">CORTES PREMIUM</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Ribeye</h3>
+        <p>Corte marmoleado y jugoso cocinado al carbón.</p>
+        <div class="precio">$25</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Tomahawk</h3>
+        <p>El rey de los cortes premium para compartir.</p>
+        <div class="precio">$50</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1529692236671-f1de5e6a9d1a?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>New York Steak</h3>
+        <p>Suavidad y sabor intenso a la parrilla.</p>
+        <div class="precio">$30</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Picaña</h3>
+        <p>Tradicional corte brasileño lleno de sabor.</p>
+        <div class="precio">$28</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>T-Bone</h3>
+        <p>Filete y strip steak en un solo corte espectacular.</p>
+        <div class="precio">$42</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Arrachera</h3>
+        <p>Marinada y asada lentamente al fuego.</p>
+        <div class="precio">$24</div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EMBUTIDOS -->
+
+<section>
+
+  <h2 class="titulo">EMBUTIDOS & PARRILLA</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1529694157871-4e2c4f1b4c58?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Chorizo Argentino</h3>
+        <p>Asado lentamente con especias tradicionales.</p>
+        <div class="precio">$12</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Salchicha Ahumada</h3>
+        <p>Embutido artesanal con sabor intenso.</p>
+        <div class="precio">$10</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Bratwurst</h3>
+        <p>Salchicha alemana dorada al grill.</p>
+        <div class="precio">$14</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Morcilla</h3>
+        <p>Tradicional morcilla asada al carbón.</p>
+        <div class="precio">$11</div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- BEBIDAS -->
+
+<section>
+
+  <h2 class="titulo">BEBIDAS</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Limonada</h3>
+        <p>Natural y refrescante.</p>
+        <div class="precio">$5</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Refrescos</h3>
+        <p>Coca-Cola, Sprite, Fanta y más.</p>
+        <div class="precio">$4</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200&auto=format&fit=crop">
+      <div class="contenido">
+        <h3>Cerveza Artesanal</h3>
+        <p>Perfecta para acompañar tus cortes.</p>
+        <div class="precio">$7</div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <h2>GRILL-AOS 🔥</h2>
+
+  <p>El verdadero sabor de la parrilla</p>
+
+  <br>
+
+  <p>© 2026 Todos los derechos reservados</p>
+
+</footer>
+
+
+<a class="whatsapp" href="https://wa.me/5210000000000">
+  WhatsApp
+</a>
+
+</body>
+</html>
